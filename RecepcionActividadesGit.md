@@ -8,6 +8,18 @@ Es uno de los requisitos básicos en un modelo de madurez de un Proceso Software
 
 Por los motivos previos, cualquier entrega de código fuente sería  muy conveniente hacerlo con esta herramienta que debiera ser tratada, según mi opinión, como un aspecto trasversal a todos los módulos/asignaturas de un ciclo de informática.
 
+## Documentación a estudiar previamente
+
+Es necesario tener conocimientos básicos sobre [SCM](https://es.wikipedia.org/wiki/Control_de_versiones) (Sistemas de Control de Versiones, fundamentalmente [GIT](https://git-scm.com).
+
+Es un requisito tanto para el intructor como para los alumnos. Es necesario introducir o repasar contenidos sobre GIT. Para ello, el manual de referencia ha sido siempre el [libro ProGit](https://github.com/progit/progit2-es/releases/download/2.1.19/progit_v2.1.19.pdf) de *Scott Chacon* y *Ben Straub*, disponible en formato online (html) y en PDF en diferentes idiomas y el material de [documentación de la propia página git-scm.com](https://git-scm.com/doc).
+
+**Es suficiente los cuatros primeros capítulos** de este libro. Como recurso se le ha pasado los tres primeros capítulos resaltando los aspectos más relevantes e importantes:
+
+1. [Capítulo 1 ProGit (resaltado)](doc/progit_v2.1.2_(tema1).pdf)
+2. [Capítulo 2 ProGit (resaltado)](doc/progit_v2.1.2_(tema2).pdf)
+3. [Capítulo 3 ProGit (resaltado)](doc/progit_v2.1.2_(tema3).pdf)
+
 ## Pasos para crear un entorno de realización de actividades
 
 1. [PRIMER PASO](Git-1-PlanteamientoDeActividad.md): Depositar un recurso o el **planteamiento de una actividad** en un repositorio local y sincronizado en un repositorio en Bitbucket.
@@ -50,8 +62,8 @@ Por los motivos previos, cualquier entrega de código fuente sería  muy conveni
 
 **Introduce complejidad inevitablemente mientras el alumno no adquiera cierta práctica** y comprensión de los conceptos primitivos de esta tecnología. La curva de aprendizaje.
 
-En términos de una curva de *Aprendizaje/Tiempo*, es empinada puesto que en poco tiempo se consiguen capacidades que mejoran significativamente las posibilidades del alumno que le ayudarán en el proceso aprendizaje en materia de programación. Para volver a versiones previas funcionales, para deshacer cambios, etiquetarlos, para trabajar en equipo, etc.
+En términos de una curva de *Aprendizaje/Tiempo*, es empinada puesto que **en poco tiempo se consiguen capacidades que mejoran significativamente las posibilidades del alumno** que le ayudarán en el proceso aprendizaje en materia de programación. Para volver a versiones previas funcionales, para deshacer cambios, etiquetarlos, para trabajar en equipo, etc.
 
-En términos de una curva de *Esfuerzo/Tiempo*, es empinada en cuanto a que GIT no es una herramienta trivial por las múltiples posibilidades que ofrece y particularmente en el manejo de diferentes ramas de desarrollo e integración entre ellas. En pocas horas, se puede lograr un dominio de GIT suficiente para manejarse con él.
+En términos de una curva de *Esfuerzo/Tiempo*, es empinada en cuanto a que GIT no es una herramienta trivial por las múltiples posibilidades que ofrece y particularmente en el manejo de diferentes ramas de desarrollo e integración entre ellas. En pocas horas, se puede lograr un dominio de GIT suficiente para manejarse con él, pero **exige esa capacidad de esfuerzo de leer la documentación desde el principio y parándose detenidamente a entender cada punto de sus fundamentos**, que luego permitirán resolver problemas enteniendo por qué se producen y no manejarlo de forma meramente mecánica.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/b/bb/180px-Steeplearningcurve1_es.png) ![](https://upload.wikimedia.org/wikipedia/commons/8/8a/180px-Steeplearningcurve0_es.png)

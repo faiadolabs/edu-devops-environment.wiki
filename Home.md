@@ -12,15 +12,7 @@ Es este repo se publicarán los scripts utilizados y se describirá una estrateg
 
 ## Requisitos Previos
 
-Es necesario tener conocimientos básicos sobre [SCM](https://es.wikipedia.org/wiki/Control_de_versiones) (Sistemas de Control de Versiones, fundamentalmente [GIT](https://git-scm.com).
-
-Es un requisito tanto para el intructor como para los alumnos. Es necesario introducir o repasar contenidos sobre GIT. Para ello, el manual de referencia ha sido siempre el [libro ProGit](https://github.com/progit/progit2-es/releases/download/2.1.19/progit_v2.1.19.pdf) de *Scott Chacon* y *Ben Straub*, disponible en formato online (html) y en PDF en diferentes idiomas y el material de [documentación de la propia página git-scm.com](https://git-scm.com/doc).
-
-**Es suficiente los cuatros primeros capítulos** de este libro. Como recurso se le ha pasado los tres primeros capítulos resaltando los aspectos más relevantes e importantes:
-
-1. [Capítulo 1 ProGit (resaltado)](doc/progit_v2.1.2_(tema1).pdf)
-2. [Capítulo 2 ProGit (resaltado)](doc/progit_v2.1.2_(tema2).pdf)
-3. [Capítulo 3 ProGit (resaltado)](doc/progit_v2.1.2_(tema3).pdf)
+* Por una parte el estudio de GIT y sus fundamentos para utilizarlo como herramienta como [requisito previo a este marco de trabajo](RecepcionActividadesGit.md#Documentación-a-estudiar-previamente).
 
 También, dependiendo del módulo tratado, y dependiendo de las diferentes tecnologías trabajadas, también podría ser necesario conocimientos básicos de [Maven](https://maven.apache.org), [Grandle](https://gradle.org), [Docker](https://www.docker.com), [Shell Script](https://en.wikipedia.org/wiki/Shell_script), [curl](https://curl.haxx.se), etc.
 
