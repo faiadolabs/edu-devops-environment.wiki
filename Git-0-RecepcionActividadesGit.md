@@ -56,7 +56,7 @@ Es un requisito tanto para el intructor como para los alumnos. Es necesario intr
 
 * Posibilidad de compartir en todo momento el desarrollo de su práctica con el profesor, de forma que el planteamiento de dudas, o petición de ayuda para que puedan desbloquearse y poder continuar con su práctica es inmediato.
 
-* Posibilidad de trabajar en grupo tal y como tendrán qye hacer en un contexto laboral.
+* Posibilidad de **trabajar en grupo tal y como tendrán que hacer en un contexto laboral**.
 
 ## Inconveniencias
 

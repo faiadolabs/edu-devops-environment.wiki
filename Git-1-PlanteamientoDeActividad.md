@@ -12,6 +12,8 @@ Lo que nos interesa es plantear una actividad y dar unas especificaciones a la m
 
 Las ventajas de markdown y por qué se empezó a usar ya están reseñadas en su [documentación](https://markdown-guide.readthedocs.io/en/latest/). Sin embargo está bien plantearse el porqué en un contexto educativo. Las razones que me parecen importantes son las siguientes:
 
+* Es un formato que se está estandarizando para la documentación de casi cualquir cosa. Los principales servicios de alojamientos de repositorios de código fuente reconocen este formato para su documentación. Herramientas como el propio whatsapp, Telegram se basan en una notación reducida de este. Se utilizan en populares herramientas colaborativas como Jira y Trello. Es un estándar de facto.
+
 * Generamos la documentación **en texto plano**. Idependientemente de que a partir su sencilla  notación en texto plano podamos darle un formato limpio y agradable a la lectura, que sea en texto plano facilita:
 	* **Controlar el versionado con GIT**, de forma que podamos ver las diferencias que se van realizando en cada versión. Comparar fácilmente versiones previas de este fichero.
 	* **Usar cualquier herramienta para su edición**, desde un simple bloc de notas, hasta un editor en terminal (`vim`, `nano`, `emacs`, ...), los propios IDEs que en su mayoría ya traen complementos a esta notación preinstalados; Y prescindiendo de herramientas mucho más pesadas o propietarias como un Microsoft Word...
@@ -59,9 +61,29 @@ El fichero `README.md` raiz es un poco a gusto de cada uno. Personalmente **me g
 
 * Les suerlo poner una vista de la estructura de ficheros y directorios que se encuentran en el repo. Esto es muy útil para proyectarlo y explicar cómo está estructurado todo, qué ficheros deben modificar (suele haber documentos de los que deben partir), y cómo organizar la solución de su actividad.
 
+* Les suelo poner una sección para especificar **la estrategia de ramificación** que utilizo. Qué ramas utilizado y para qué utilizo cada una de ellas.
+
 * Les suelo dar unas vagas ideas de cómo contribuir con el intructor o el resto de compañeros. Corrigiendo erratas, revisando el código que existe, mejorándolo. Suelo transmitir que pueden hacer **pull request** al repo y que además se valorará positivamente en la actividad.
 
-* Y finalmente con quien contactar en relación al repo. Estos dos últimos apartados realmente forma parte de la plantilla de cualquier README de un repo cualquiera.
+* Y finalmente con quien contactar en relación al repo. Estos dos últimos apartados realmente forma parte de la plantilla de cualquier `README.md` de un repo cualquiera.
 
 ## Crear el repositorio y sincronizarlo con un repo remoto.
+
+Creo el repositorio local y lo sincronizo con un repo remoto en bitbucket. Aquí realmente lo relevante es que utilizo ramas distintas para diferentes propósitos:
+
+* **Utilizo la rama `master`**: para la especificación de requerimientos de la actividad (el enunciado), especificar también los ficheros de los que deben partir. Por ejemplo les indico que deben generar su documentación en markdown en el fichero [doc/Work.md](doc/samples/edu-apache2-configuracion/doc/Work.md). O si es una actividad en java, les genero la estructura de clases y marco con `TODO:` donde deben empezar a codificar. O defino **Interfaces** para luego poder acoplar *test automatizados*.
+
+* **Utilizo la rama `solucionA`, `soluciónB`, etc**: para dar la solución al ejericicio como su nombre indica. Pueden ser varias diferentes obviamente. Pueden partir de puntos diferentes (como creando versiones y subversiones de una misma solución). Aquí se empieza a notar y mucho la ventaja de saber utilizar GIT con ramas.
+
+* **Utilizo la rama `test`**: Para llevar en una rama dedicada de desarrollo toda la parte de tests automatizados. Por ejemplo para Java, JUnit para PHP, PhpUnit o [shell scripts por ejemplo](doc/samples/edu-apache2-configuracion/test/test1.sh), para cosas más específicas, como acceder a ciertas urls o hacer otras comprobaciones.
+
+**Es importante destacar que:**
+
+* La rama de padre de las demás va a ser la master.
+* Mantener la *solución* y los *test* en ramas diferentes permitirán compartir con los alumnos cuando se desee cada parte o incluso no compartir una de ellas.
+* Mantener el enunciado como una rama permitirá ir evolucionando éste conforme los alumnos ya están trabajando con él. Recordemos que en marcos ágiles "*el cambio siempre es bienvenido*" y debemos fomentar la adaptación a este sobre todo en la industria del software.
+* Mantengo todas las ramas sincronizadas con un repo remoto pero **no será este remoto el que comparta con los alumnos**. Detallaré el porqué en pasos sucesivos.
+
+
+
 
