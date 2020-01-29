@@ -20,5 +20,5 @@ También, dependiendo del módulo tratado, y dependiendo de las diferentes tecno
 
 ## Partes
 
-1. [Recepción de actividades con GIT](RecepcionActividadesGit.md)
+1. [Recepción de actividades con GIT](Git-0-RecepcionActividadesGit.md)
 2. [Validacion Actividades en un entorno de Entrega e Integración Continuada](ValidacionActividadesJenkins.md)

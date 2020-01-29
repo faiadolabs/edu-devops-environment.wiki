@@ -26,35 +26,35 @@ Es un requisito tanto para el intructor como para los alumnos. Es necesario intr
 
 2. [SEGUNDO PASO](Git-2-RegistroEnBitbucket.md): **Licencia para ámbito académico de Atlassian** para el instructor. Registro de alumnos en Bitbucket y creación de grupos de alumnos. Motivos por la elección de este servicio.
 
-3. [TERCER PASO](Git-3-RepositorioOrigenForks.md): Compartir repositorios al grupo para que los alumnos contribuyan al mismo, bien aportando correcciones o sugerencias, solicitudes de aclaración de especificaciones de una actividad, o cualquier otra cosa en la que **el alumno pueda contribuir a mejorar los recursos didácticos**.
+3. [TERCER PASO](Git-3-RepositorioOrigenForks.md): Compartir repositorios al grupo para que los alumnos contribuyan al mismo, bien aportando correcciones o sugerencias, solicitudes de aclaración de especificaciones de una actividad, o cualquier otra cosa en la que **el alumno pueda contribuir a mejorar los recursos didácticos**. *Pull requests*.
 
 4. [CUARTO PASO](Git-4-RepositorioForkActividad.md): Creación de sus propios **repositorios privados** (**forks del repositorio del profesor**) donde los alumnos pueden tener su solución a la actividad. Otorgamiento de permisos de acceso al instructor. Y método de obtención de novedades sobre la actualización o corrección de las especificaciones.
 
-5. [QUINTO PASO](Git-5-ScriptEduGit.md): **Obtención de actividad de los alumnos** por parte del instrucción. Scripts. Creación de sugerencias a los alumnos. Pull Requests.
+5. [QUINTO PASO](Git-5-ScriptEduGit.md): **Obtención de actividad de los alumnos** por parte del instructor. Scripts. Creación de sugerencias a los alumnos.
 
 6. [SEXTO PASO](Git-6-ArchivoBranchesAlumnos.md): **Archivo** de actividades de alumnos curso tras curso.
 
 ## Ventajas para el profesor
 
-* Histórico de cambios realizados por el alumno. Cada cambio depositado en el repositorio es relativo a una fecha por lo que el seguimiento de las actividades ofrece más posibilidades.
+* **Histórico de cambios realizados por el alumno**. Cada cambio depositado en el repositorio es relativo a una fecha por lo que el seguimiento de las actividades ofrece más posibilidades. Si en una determinada sesión el instructor pide a los alumnos que trabajen en una determinada actividad, se puede pedir que al finalizar la sesión realicen un push de los commits creados durante ese tiempo (sea cual sea lo que han avanzado), pudiendo **ver en qué han trabajado en esa ventana temporal**. En la realización de una prueba (tipo examen), realizar un push de un commit es una **evidencia del trabajo que han hecho**, con sello de tiempo. Si en la hoja del examen copian el checksum del commit y firman debajo, se puede consider fiable la entrega.
 
-* Automatiación de la recepción de todas las actividades de los alumnos. Simplemente con la ejecución de un script o consumido por cualquier otro sistema de validación, como Jenkins, ejemplo.
+* **Automatiación de la recepción de todas las actividades de los alumnos**. Simplemente con la ejecución de un script o consumido por cualquier otro sistema de validación, como Jenkins, ejemplo.
 
-* Posibilidad de plantear trabajo en Equipo y posibilidad de conocer el trabajo aportado por cada miembro dado el código depositado por estos.
+* **Posibilidad de plantear trabajo en Equipo** y **posibilidad de conocer el trabajo aportado por cada miembro** dado el código depositado por estos.
 
-* Posibilidad de plantear cambios durante el transcurso de la actividad por parte de los alumnos. Recordemos que en contextos ágiles, *"el cambio es bienvenido"*. Con [Pull Requests](https://www.atlassian.com/es/git/tutorials/making-a-pull-request), por ejemplo.
+* **Posibilidad de plantear cambios durante el transcurso de la actividad** por parte de los alumnos. Recordemos que en contextos ágiles, *"el cambio es bienvenido"*. Con [Pull Requests](https://www.atlassian.com/es/git/tutorials/making-a-pull-request), por ejemplo.
 
-* Posibilidad de mantener en diferentes ramas el punto de partida de una actividad (enunciado), una solución planteada, un test automatizado que validará la actividad, o cualquier otra entrega que puede ser compartida con los alumnos individualmente.
+* **Posibilidad de mantener en diferentes ramas** el punto de partida de una actividad (enunciado), una solución planteada, un test automatizado que validará la actividad, o cualquier otra entrega que puede ser compartida con los alumnos individualmente.
 
-* Mayor correspondencia del trabajo que realizarán los alumnos en el contexto de la empresa y las actividades didácticas propuestas en el contexto educativo, manejando herramientas como nexo de unión con este como GIT, IDEs, herramientas de Integración Contínua, técnicas de programación como [XP](https://es.wikipedia.org/wiki/Programación_extrema), [TDD](https://es.wikipedia.org/wiki/Desarrollo_guiado_por_pruebas), ect.
+* **Mayor correspondencia del trabajo que realizarán los alumnos en el contexto de la empresa** y las actividades didácticas propuestas en el contexto educativo, manejando herramientas como nexo de unión con este como GIT, IDEs, herramientas de Integración Contínua, técnicas de programación como [XP](https://es.wikipedia.org/wiki/Programación_extrema), [TDD](https://es.wikipedia.org/wiki/Desarrollo_guiado_por_pruebas), ect.
 
 ## Ventajas para el alumno
 
-* Posibilidad de llevar un seguimiento del trabajo y de volver hacia atrás a versiones previas. Permiten realizar cambios en las actividades de forma que se puedan deshacer estos hacia la versión funcional que habían alcanzado previamente. O gracias al uso de ramas, planteamiento de soluciones alternativas.
+* Posibilidad de llevar un **seguimiento del trabajo y de volver hacia atrás a versiones previa**. Permiten realizar cambios en las actividades de forma que se puedan deshacer estos hacia la versión funcional que habían alcanzado previamente. O gracias al uso de ramas, planteamiento de soluciones alternativas.
 
-* Posibilidad de compartir más fácilmente código entre entornos diferentes de desarrollo como el ordenador de la propia aula y el ordenador personal donde deben continuar con el desarrollo de sus  actividades propuestas.
+* **Posibilidad de compartir más fácilmente código entre entornos diferentes de desarrollo** como el ordenador de la propia aula y el ordenador personal donde deben continuar con el desarrollo de sus  actividades propuestas.
 
-* Posibilidad de compartir en todo momento el desarrollo de su práctica con el profesor, de forma que el planteamiento de dudas, o petición de ayuda para que puedan desbloquearse y poder continuar con su práctica es inmediato.
+* Posibilidad de **compartir** en todo momento el desarrollo de su práctica **con el profesor**, de forma que el planteamiento de dudas, o petición de ayuda para que puedan desbloquearse y poder continuar con su práctica es inmediato.
 
 * Posibilidad de **trabajar en grupo tal y como tendrán que hacer en un contexto laboral**.
 
