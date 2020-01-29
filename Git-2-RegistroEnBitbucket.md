@@ -1,6 +1,6 @@
 # Segundo paso. Registro en Bitbucket
 
-**[Lista de pasos](RecepcionActividadesGit.md#Pasos-para-crear-un-entorno-de-realización-de-actividades)**
+**[Lista de pasos](Git-0-RecepcionActividadesGit.md#Pasos-para-crear-un-entorno-de-realización-de-actividades)**
 
 ## Por qué usar Bitbucket
 
@@ -35,3 +35,21 @@ Otra consideración que hay que hacer, es que el acceso a bitbucket desde termin
 * La opción preferente es indicar a los alumnos que no hagan una identificación con contraseña sino que para mantener sincronizados sus repos lo hagan a través de un par de claves.
 
 * La otra opcióm es que, deslogueándose primero, intenten loguearse manifestando que han olvidado su contraseña. Ponen el correo-e de su cuenta y recibirán en él un enlace para establecer una nueva contraseña (aunque realmente no había establecida ninguna). Esta opción permite el logueo con OAuth o con contraseña según elija el alumno. Aunque no se recomienda la segunda por los motivos antes descritos.
+
+## Creación de Grupos de alumnos e instructores
+
+Antes mencionaba la posibilidad de crear una cuenta de bitbucket con licencia académica y aquí voy a describir su primera ventaja.
+
+En una cuenta gratuita de bitbucket se van a poder establecer repositorios privados y poder invitar hasta 5 personas a participar en él (con diferentes roles). En la cuenta acedémica del profesor este límite a 5 desaparece por lo que permite tener todos los alumnos que queramos participando en un repositorio.
+
+Además de esto, bitbucket (licencia académica) permitirá establecer roles por grupos. Una imagen vale más que mil palabras:
+
+![Ilustración de grupos de alumnos y profesores con acceso a un repo](img/bitbucket-userAndGroupAccess.png)
+
+En esta ilustración se puede ver para este repo en `Settings->User and group access` como se da acceso de escritura a dos grupos de alumnos, correspondientes a los módulos de los ciclos de DAW y ASIR; Y a un grupo de profesores. La ventaja de utilizar grupos de roles es evidente. Mucho más fácil su administración.
+
+![Ilustración de todos los grupos creados](img/bitbucket-userGroups.png)
+
+La creación de grupos es a discreccionalidad. Lo lógico sería crear un grupo por aula o sub grupos de estos (si es necesario). También se puede crear un grupo de profesores con un interés común sobre una materia.
+
+Más adelante explicó cómo manejar la colaboración o las contribuciones en un repo y por qué, en el ejemplo de estas ilustraciones, se le otorga permisos de escritura a los alumnos.

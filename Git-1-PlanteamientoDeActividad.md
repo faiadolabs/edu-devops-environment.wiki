@@ -1,6 +1,6 @@
 # Primer paso. Planteamiento de una actividad en Git
 
-**[Lista de pasos](RecepcionActividadesGit.md#Pasos-para-crear-un-entorno-de-realización-de-actividades)**
+**[Lista de pasos](Git-0-RecepcionActividadesGit.md#Pasos-para-crear-un-entorno-de-realización-de-actividades)**
 
 ## Introducción y Objeto
 
