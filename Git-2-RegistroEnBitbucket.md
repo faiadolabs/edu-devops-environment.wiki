@@ -8,7 +8,7 @@ En su momento, cuando empecé me planteé utilizar también GitHub, muy popular 
 
 [Bitbucket](https://www.atlassian.com/es/software/bitbucket) lo desarrolla [Atlassian](https://www.atlassian.com/es) y esta empresa es todo un referente en lo que respecta al Proceso Software y su gestión. En su momento decidí utilizar su servicio por dos motivos:
 
-* Da la **posibilidad de mantener repositorios privados** con una licencia de uso gratuíta e indefinida y permite colaborar en estos hasta cinco miembros. Ideal para statsUps con licencia libre en el ámbito profesional.
+* Da la **posibilidad de mantener repositorios privados** con una licencia de uso gratuíta e indefinida y permite colaborar en estos hasta cinco miembros. Ideal para *startUps* con licencia libre en el ámbito profesional.
 
 * Da una **[licencia académica](https://www.atlassian.com/es/software/views/bitbucket-academic-license) a profesores** que utilicen este servicio permitiendo utilizar funciones más avanzadas como gestión por proyectos, grupos sin límites de personas entre otras.
 
