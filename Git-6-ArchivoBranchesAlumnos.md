@@ -15,7 +15,7 @@ Sería razonable pensar que los repositorios se vayan a seguir evolucionando y u
 
 Como se puede ver en el siguiente esquema, realicé un script ('[edu-git-archive]()'), que simplemente archiva de una forma recuperable las ramas de los alumnos de un curso cuando este finalice.
 
-![Gif frame1](img/esquemaDeRepos-frame8.jpg)
+![Gif frame1](img/esquemaDeRepos-frame9.jpg)
 
 Los pasos que debo realizar si quiero archivar las soliciones y dejar el repositorio *limpio* para un próximo curso son:
 

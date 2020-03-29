@@ -39,33 +39,34 @@ La estructura de la documentación en el repo podría ser algo así:
 
 El fichero `README.md` raiz es un poco a gusto de cada uno. Personalmente **me gusta hacer lo siguiente**:
 
-* Hacer un breve sumario de *"Para qué es este repo"*.
+* Hacer un **breve sumario** de *"Para qué es este repo"*.
 
-* De una u otra forma especificar en qué consiste el ejercicio.
+* De una u otra forma **especificar en qué consiste el ejercicio**.
 
-* Indicar unos "Prerequisitos" que dejen claro qué aspectos deberían controlar antes de ponerse a trabajar. Es importante detallarlo sobretodo cuando se trata de un régimen modular de asignaturas en las que no necesariamente hay un orden lógico en la matrícula.
-* Especificar qué se prentende aprender o entrenar en el ejercicio. Objetivos didácticos, competencias adquiridas, resultados de aprendizaje...
+* Indicar unos "*Prerequisitos*" que dejen claro qué **aspectos deberían controlar antes de ponerse a trabajar**. Es importante detallarlo sobretodo cuando se trata de un régimen modular de asignaturas en las que no necesariamente hay un orden lógico en la matrícula.
 
-* Luego habrá una parte donde se especificará el mecanismo de entrega, las cosas que debe hacer *antes de ponerse a trabajar* (en qué consiste esto y el porqué de cada cosa lo detalleré más adelante):
+* **Especificar qué se prentende aprender o entrenar en el ejercicio**. Objetivos didácticos, competencias adquiridas, resultados de aprendizaje...
+
+* Luego habrá una parte donde se especificará el **mecanismo de entrega**, las cosas que debe hacer *antes de ponerse a trabajar* (en qué consiste esto y el porqué de cada cosa lo detalleré más adelante):
 	* Hacer un *fork*
 	* Clonar el repositorio
 	* Crear una rama de trabajo
 	* Y otras cosas...
 
-* La forma en la que debe documentar su trabajo (a parte de realizarlo). Esto implica generalmente estas cosas:
-	* Leer un `README.md` específico sobre cómo documentar. Esto lo hago en un documento a parte para facilitarme la organización y poder utilizar un fichero u otro dependiendo del tipo de ejericico.
-	* Escribir la propia documentación del alumno en un documento `doc/Work.md`. (En este documento es donde deben escribir lo que quieran transmitir/transmitirse sobre la realización del ejercicio al instructor o a ellos mismos cuando revisen en el futuro el ejercicio que han hecho.
-	* Un fichero `changelog.md' donde harán corresponder las versiones que vayan generando de su solución haciendo una descripción de cada una de ellas.
+* **La forma en la que debe documentar su trabajo** (a parte de realizarlo). Esto implica generalmente estas cosas:
+	* **Leer** un `README.md` específico sobre cómo documentar. Esto lo hago en un documento a parte para facilitarme la organización y poder utilizar un fichero u otro dependiendo del tipo de ejericico.
+	* **Escribir** la propia documentación del alumno en un documento `doc/Work.md`. (En este documento es donde deben escribir lo que quieran transmitir/transmitirse sobre la realización del ejercicio al instructor o a ellos mismos cuando revisen en el futuro el ejercicio que han hecho.
+	* **Versionar** en un fichero `changelog.md'. Se harán corresponder las versiones que vayan generando de su solución haciendo una descripción de cada una de ellas.
 
-* Les intento poner un *changelog* de los cambios que voy realizando en las especificaciones.
+* Les intento poner un *changelog* de los **cambios que voy realizando en las especificaciones**.
 
-* Les suerlo poner una vista de la estructura de ficheros y directorios que se encuentran en el repo. Esto es muy útil para proyectarlo y explicar cómo está estructurado todo, qué ficheros deben modificar (suele haber documentos de los que deben partir), y cómo organizar la solución de su actividad.
+* Les suerlo poner una **vista de la estructura de ficheros** y directorios que se encuentran en el repo. Esto es muy útil para proyectarlo y explicar cómo está estructurado todo, qué ficheros deben modificar (suele haber documentos de los que deben partir), y cómo organizar la solución de su actividad.
 
 * Les suelo poner una sección para especificar **la estrategia de ramificación** que utilizo. Qué ramas utilizado y para qué utilizo cada una de ellas.
 
 * Les suelo dar unas vagas ideas de cómo contribuir con el intructor o el resto de compañeros. Corrigiendo erratas, revisando el código que existe, mejorándolo. Suelo transmitir que pueden hacer **pull request** al repo y que además se valorará positivamente en la actividad.
 
-* Y finalmente con quien contactar en relación al repo. Estos dos últimos apartados realmente forma parte de la plantilla de cualquier `README.md` de un repo cualquiera.
+* Y finalmente **con quien contactar en relación al repo**. Estos dos últimos apartados realmente forma parte de la plantilla de cualquier `README.md` de un repo cualquiera.
 
 ## Crear el repositorio y sincronizarlo con un repo remoto.
 
@@ -75,7 +76,7 @@ Creo el repositorio local y lo sincronizo con un repo remoto en bitbucket. Aquí
 
 * **Utilizo la rama `solucionA`, `soluciónB`, etc**: para dar la solución al ejericicio como su nombre indica. Pueden ser varias diferentes obviamente. Pueden partir de puntos diferentes (como creando versiones y subversiones de una misma solución). Aquí se empieza a notar y mucho la ventaja de saber utilizar GIT con ramas.
 
-* **Utilizo la rama `test`**: Para llevar en una rama dedicada de desarrollo toda la parte de tests automatizados. Por ejemplo para Java, JUnit para PHP, PhpUnit o [shell scripts por ejemplo](doc/samples/edu-apache2-configuracion/test/test1.sh), para cosas más específicas, como acceder a ciertas urls o hacer otras comprobaciones.
+* **Utilizo la rama `test`**: Para llevar en una rama dedicada de desarrollo toda la parte de tests automatizados. Por ejemplo para Java, JUnit, para PHP, PhpUnit o [shell scripts por ejemplo](doc/samples/edu-apache2-configuracion/test/test1.sh), para cosas más específicas, como acceder a ciertas urls o hacer otras comprobaciones.
 
 **Es importante destacar que:**
 

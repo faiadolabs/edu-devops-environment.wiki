@@ -32,9 +32,9 @@ En definitiva, el registro en Bitbucket, gracias a Google, es tan sencillo como 
 
 Otra consideración que hay que hacer, es que el acceso a bitbucket desde terminal, por ejemplo para sincronizar un repo, no está establecida en el registro (porque al loguearse con Google no la establecemos). Ante esto 2 soluciones:
 
-* La opción preferente es indicar a los alumnos que no hagan una identificación con contraseña sino que para mantener sincronizados sus repos lo hagan a través de un par de claves.
+* La opción preferente es indicar a los alumnos que no hagan una identificación con contraseña sino que para mantener sincronizados sus repos lo hagan **a través de par de claves**. [*SSH-Keys*](https://confluence.atlassian.com/bitbucket/set-up-an-ssh-key-728138079.html)
 
-* La otra opcióm es que, deslogueándose primero, intenten loguearse manifestando que han olvidado su contraseña. Ponen el correo-e de su cuenta y recibirán en él un enlace para establecer una nueva contraseña (aunque realmente no había establecida ninguna). Esta opción permite el logueo con OAuth o con contraseña según elija el alumno. Aunque no se recomienda la segunda por los motivos antes descritos.
+* La otra opcióm es que, deslogueándose primero, intenten loguearse manifestando que han olvidado su contraseña. Ponen el correo-e de su cuenta y recibirán en él un enlace para **establecer una nueva contraseña** (aunque realmente no había establecida ninguna). Esta opción permite el logueo con OAuth o con contraseña según elija el alumno. Aunque no se recomienda la segunda por los motivos antes descritos.
 
 ## Creación de Grupos de alumnos e instructores
 

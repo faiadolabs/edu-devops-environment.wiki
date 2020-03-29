@@ -1,12 +1,12 @@
 # Recepción de Actividades con GIT. Introducción
 
-Siempre que se trabaje con código fuente, ya sea un proyecto de **desarrollo de una aplicación Software** o bien para **desarrollo y mantenimiento de scripts** de automatización de sistemas siempre será conveniendo mantenerlo bajo un Sistema de Control de Versiones o [SCM](https://es.wikipedia.org/wiki/Control_de_versiones).
+Siempre que se trabaje con código fuente, ya sea un proyecto de **desarrollo de una aplicación Software** o bien para **desarrollo y mantenimiento de scripts** de automatización de sistemas; Siempre será conveniente mantenerlo bajo un Sistema de Control de Versiones o [SCM](https://es.wikipedia.org/wiki/Control_de_versiones).
 
 Es uno de los requisitos básicos en un modelo de madurez de un Proceso Software como [CMMI](https://es.wikipedia.org/wiki/Capability_Maturity_Model) y por ello, **se ha estandarizado su uso en cualquier ambiente profesional. Cualquier empresa va a mantener todo código fuente en un SCM y fundamentalmente en GIT**.
 
 **Es imprescindible que un alumno de un ciclo profesional** de Desarrollo de Aplicaciones Informáticas o de Administración de Sistemas **tenga conocimientos solventes sobre estas herramientas**.
 
-Por los motivos previos, cualquier entrega de código fuente sería  muy conveniente hacerlo con esta herramienta que debiera ser tratada, según mi opinión, como un aspecto trasversal a todos los módulos/asignaturas de un ciclo de informática.
+Por los motivos previos, cualquier entrega de código fuente sería  muy conveniente hacerlo con esta herramienta que debiera ser tratada, según mi opinión, como un **aspecto trasversal a todos los módulos/asignaturas de un ciclo de informática**.
 
 ## Documentación a estudiar previamente
 
@@ -14,7 +14,7 @@ Es necesario tener conocimientos básicos sobre [SCM](https://es.wikipedia.org/w
 
 Es un requisito tanto para el intructor como para los alumnos. Es necesario introducir o repasar contenidos sobre GIT. Para ello, el manual de referencia ha sido siempre el [libro ProGit](https://github.com/progit/progit2-es/releases/download/2.1.19/progit_v2.1.19.pdf) de *Scott Chacon* y *Ben Straub*, disponible en formato online (html) y en PDF en diferentes idiomas y el material de [documentación de la propia página git-scm.com](https://git-scm.com/doc).
 
-**Es suficiente los cuatros primeros capítulos** de este libro. Como recurso se le ha pasado los tres primeros capítulos resaltando los aspectos más relevantes e importantes:
+**Es suficiente los cuatros primeros capítulos** de este libro. Como recurso y apoyo se comparte con los alumnos los tres primeros capítulos, resaltando los aspectos más relevantes e importantes:
 
 1. [Capítulo 1 ProGit (resaltado)](doc/progit_v2.1.2_(tema1).pdf)
 2. [Capítulo 2 ProGit (resaltado)](doc/progit_v2.1.2_(tema2).pdf)
@@ -57,6 +57,10 @@ Es un requisito tanto para el intructor como para los alumnos. Es necesario intr
 * Posibilidad de **compartir** en todo momento el desarrollo de su práctica **con el profesor**, de forma que el planteamiento de dudas, o petición de ayuda para que puedan desbloquearse y poder continuar con su práctica es inmediato.
 
 * Posibilidad de **trabajar en grupo tal y como tendrán que hacer en un contexto laboral**.
+
+* **Práctica de las herramientas** con las que trabajará en un entorno profesional.
+
+* **Mejor organización, documentación y normalización del trabajo** realizado en sus estudios, permitiendo que pueda formar parte de su biblioteca de ejemplos.
 
 ## Inconveniencias
 
