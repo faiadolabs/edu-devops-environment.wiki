@@ -71,3 +71,7 @@ En términos de una curva de *Aprendizaje/Tiempo*, es empinada puesto que **en p
 En términos de una curva de *Esfuerzo/Tiempo*, es empinada en cuanto a que GIT no es una herramienta trivial por las múltiples posibilidades que ofrece y particularmente en el manejo de diferentes ramas de desarrollo e integración entre ellas. En pocas horas, se puede lograr un dominio de GIT suficiente para manejarse con él, pero **exige esa capacidad de esfuerzo de leer la documentación desde el principio y parándose detenidamente a entender cada punto de sus fundamentos**, que luego permitirán resolver problemas enteniendo por qué se producen y no manejarlo de forma meramente mecánica.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/b/bb/180px-Steeplearningcurve1_es.png) ![](https://upload.wikimedia.org/wikipedia/commons/8/8a/180px-Steeplearningcurve0_es.png)
+
+## Licencia
+
+Esta documentación es publicada bajo los términos de *GNU Free Documentation License Version 1.3*, lee el fichero [LICENSE](LICENSE) en este repositorio.

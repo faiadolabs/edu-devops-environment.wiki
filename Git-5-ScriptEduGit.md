@@ -69,5 +69,7 @@ Sin embargo si se quiere revisar algún aspecto concreto del código fuente de l
 Recorrer todas las soluciones de los alumnos con un sencillo loop y esta instrucción de checkout, se puede hacer una revisión rápida de un determinado aspecto en un fichero. Este script '[edu-git-checkout-coffeeAndCookie]()' realiza este compartamiento. Lo llamé así porque puedes estar tránquilamente tomando tu taza de café ☕ , mojando tranquilamente tu galleta 🍪 mientras revisas las actividades... Una demo de su uso es la siguiente:
 
 ![Gif animado del VisualCode y el script CoofeeAndCookie](img/edu-scripts-checkout-cofeeAndCookie.gif)
-
  
+## Licencia
+
+Esta documentación es publicada bajo los términos de *GNU Free Documentation License Version 1.3*, lee el fichero [LICENSE](LICENSE) en este repositorio.

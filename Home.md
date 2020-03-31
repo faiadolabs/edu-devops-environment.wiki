@@ -22,3 +22,7 @@ También, dependiendo del módulo tratado, y dependiendo de las diferentes tecno
 
 1. [Recepción de actividades con GIT](Git-0-RecepcionActividadesGit.md)
 2. [Validacion Actividades en un entorno de Entrega e Integración Continuada](Jenkins-00-ValidacionActividadesJenkins.md)
+
+## Licencia
+
+Esta documentación es publicada bajo los términos de *GNU Free Documentation License Version 1.3*, lee el fichero [LICENSE](LICENSE) en este repositorio.
