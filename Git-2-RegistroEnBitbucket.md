@@ -53,3 +53,7 @@ En esta ilustración se puede ver para este repo en `Settings->User and group ac
 La creación de grupos es a discreccionalidad. Lo lógico sería crear un grupo por aula o sub grupos de estos (si es necesario). También se puede crear un grupo de profesores con un interés común sobre una materia.
 
 Más adelante explicó cómo manejar la colaboración o las contribuciones en un repo y por qué, en el ejemplo de estas ilustraciones, se le otorga permisos de escritura a los alumnos.
+
+## Licencia
+
+Esta documentación es publicada bajo los términos de *GNU Free Documentation License Version 1.3*, lee el fichero [LICENSE](LICENSE) en este repositorio.

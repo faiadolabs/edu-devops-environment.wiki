@@ -13,7 +13,7 @@ Sería razonable pensar que los repositorios se vayan a seguir evolucionando y u
 
 ## Sincronización del repositorio local del instructor en un repo local de 'archivo'
 
-Como se puede ver en el siguiente esquema, realicé un script ('[edu-git-archive]()'), que simplemente archiva de una forma recuperable las ramas de los alumnos de un curso cuando este finalice.
+Como se puede ver en el siguiente esquema, realicé un script ('[edu-git-archive](https://bitbucket.org/eduxunta/edu-devops-environment/src/master/scripts/edu-scripts/edu-git-archive)'), que simplemente archiva de una forma recuperable las ramas de los alumnos de un curso cuando este finalice.
 
 ![Gif frame1](img/esquemaDeRepos-frame9.jpg)
 
@@ -109,3 +109,7 @@ edu-git-branch-delLocalBranchAlumnos
 ...
 [DELETED]	git branch -D SCL1920-rb-alumnoN
 ```
+
+## Licencia
+
+Esta documentación es publicada bajo los términos de *GNU Free Documentation License Version 1.3*, lee el fichero [LICENSE](LICENSE) en este repositorio.

@@ -93,3 +93,7 @@ git remote -v
 origin   git@bitbucket.org:eduxunta/edu-java-psp-u05-ejercicios-1920.git
 profesor git@bitbucket.org:username/edu-java-psp-u05-ejercicios-1920.git
 ```
+
+## Licencia
+
+Esta documentación es publicada bajo los términos de *GNU Free Documentation License Version 1.3*, lee el fichero [LICENSE](LICENSE) en este repositorio.

@@ -85,6 +85,6 @@ Creo el repositorio local y lo sincronizo con un repo remoto en bitbucket. Aquí
 * Mantener el enunciado como una rama permitirá ir evolucionando éste conforme los alumnos ya están trabajando con él. Recordemos que en marcos ágiles "*el cambio siempre es bienvenido*" y debemos fomentar la adaptación a este sobre todo en la industria del software.
 * Mantengo todas las ramas sincronizadas con un repo remoto pero **no será este remoto el que comparta con los alumnos**. Detallaré el porqué en pasos sucesivos.
 
+## Licencia
 
-
-
+Esta documentación es publicada bajo los términos de *GNU Free Documentation License Version 1.3*, lee el fichero [LICENSE](LICENSE) en este repositorio.
