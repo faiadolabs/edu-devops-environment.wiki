@@ -41,11 +41,13 @@ Pongo algunos ejemplos según el tipo de actividad o materia de estudio:
 
 ## Pasos para la puesta en funcionamiento del Jenkins
 
-1. [PRIMER PASO](Jenkins-01-PuestaEnFuncionamiento.md): Poner en funcionamiento Jenkins con todos los plugins necesarios.
+1. [PRIMER PASO](Jenkins-01-CrearTestAutomatizadosJenkinsFile.md): Crear test automatizados (según tipo de actividad) y crear ficheros de especificación de Jobs como JenkinsFile si aplica.
 
-2. [SEGUNDO PASO](Jenkins-02-CrearFicherosDeEspecificacionJobs.md): Crear test automatizados (según tipo de actividad) y crear ficheros de especificación de Jobs para Jenkins según plugin DSL y JenkinsFile.
+2. [SEGUNDO PASO](Jenkins-02-PonerEnFuncionamientoAndCrearSemillasDeJobsConDSL.md): Poner en funcionamiento Jenkins con todos los plugins necesarios y especificación de semillas DSL.
 
-3. [TERCER PASO](Jenkins-02-CrearVistaJobs.md): Crear las solapas para agrupar las actividades y dar autorización a los alumnos.
+3. [TERCER PASO](Jenkins-03-CrearVistaJobs.md): Crear las solapas para agrupar las actividades y dar autorización a los alumnos.
+
+4. [CUARTO PASO](Jenkins-04-Integraciones.md): [Opcional] Integrar Jenkins con otros sistemas: Telegram, DockerRegistry...
 
 ## Ventajas para el profesor
 
