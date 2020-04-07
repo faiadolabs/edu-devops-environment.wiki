@@ -90,8 +90,8 @@ De forma que si el alumno revisa sus repositorios remotos en su repo local obten
 # En el repositorio local del alumno
 git remote -v
 
-origin   git@bitbucket.org:eduxunta/edu-java-psp-u05-ejercicios-1920.git
-profesor git@bitbucket.org:username/edu-java-psp-u05-ejercicios-1920.git
+origin   git@bitbucket.org:username/edu-java-psp-u05-ejercicios-1920.git
+profesor git@bitbucket.org:eduxunta/edu-java-psp-u05-ejercicios-1920.git
 ```
 
 ## Licencia
