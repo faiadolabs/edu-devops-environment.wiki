@@ -66,7 +66,7 @@ Sin embargo si se quiere revisar algún aspecto concreto del código fuente de l
 
 	`git checkout SCL1920-nombreApellido`
 
-Recorrer todas las soluciones de los alumnos con un sencillo loop y esta instrucción de checkout, se puede hacer una revisión rápida de un determinado aspecto en un fichero. Este script '[edu-git-checkout-coffeeAndCookie](https://bitbucket.org/eduxunta/edu-devops-environment/src/master/scripts/edu-scripts/edu-git-checkout-coffeeAndCookies)' realiza este compartamiento. Lo llamé así porque puedes estar tránquilamente tomando tu taza de café ☕ , mojando tranquilamente tu galleta 🍪 mientras revisas las actividades... Una demo de su uso es la siguiente:
+Recorrer todas las soluciones de los alumnos con un sencillo loop y esta instrucción de checkout, se puede hacer una revisión rápida de un determinado aspecto en un fichero. Este script '[edu-git-checkout-coffeeAndCookie](https://bitbucket.org/eduxunta/edu-devops-environment/src/master/scripts/edu-scripts/edu-git-checkout-coffeeAndCookies)' realiza este compartamiento. [Atención a la chorrada: 😅] Lo llamé así porque puedes estar tránquilamente tomando tu taza de café ☕ , mojando tranquilamente tu galleta 🍪 mientras revisas las actividades... Una demo de su uso es la siguiente:
 
 ![Gif animado del VisualCode y el script CoofeeAndCookie](img/edu-scripts-checkout-cofeeAndCookie.gif)
 
