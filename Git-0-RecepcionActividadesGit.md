@@ -1,5 +1,7 @@
 # Recepción de Actividades con GIT. Introducción
 
+**[Volver al índice](Home.md)**
+
 Siempre que se trabaje con código fuente, ya sea un proyecto de **desarrollo de una aplicación Software** o bien para **desarrollo y mantenimiento de scripts** de automatización de sistemas; Siempre será conveniente mantenerlo bajo un Sistema de Control de Versiones o [SCM](https://es.wikipedia.org/wiki/Control_de_versiones).
 
 Es uno de los requisitos básicos en un modelo de madurez de un Proceso Software como [CMMI](https://es.wikipedia.org/wiki/Capability_Maturity_Model) y por ello, **se ha estandarizado su uso en cualquier ambiente profesional. Cualquier empresa va a mantener todo código fuente en un SCM y fundamentalmente en GIT**.
