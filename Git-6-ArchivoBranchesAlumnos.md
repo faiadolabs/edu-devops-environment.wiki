@@ -36,7 +36,7 @@ Los pasos que debo realizar si quiero archivar las soliciones y dejar el reposit
 mkdir -p ../archive
 
 # Inicializo un repo bare con el mismo nombre en la carpeta archive
-git init --bare ../archive/${PWD##*/}
+git init --bare ../archive/${PWD##*/}.git
 
 # Añado este nuevo repo como remoto con nombre archive
 git remote add archive ../archive/${PWD##*/}
