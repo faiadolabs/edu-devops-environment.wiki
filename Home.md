@@ -12,7 +12,7 @@ Es este repo se publicarán los scripts utilizados y se describirá una estrateg
 
 ## Requisitos Previos
 
-* Por una parte el estudio de GIT y sus fundamentos para utilizarlo como herramienta como [requisito previo a este marco de trabajo](../Git-0-RecepcionActividadesGit#documentación-a-estudiar-previamente).
+* Por una parte el estudio de GIT y sus fundamentos para utilizarlo como herramienta como [requisito previo a este marco de trabajo](Git-0-RecepcionActividadesGit#documentación-a-estudiar-previamente).
 
 También, dependiendo del módulo tratado, y dependiendo de las diferentes tecnologías trabajadas, también podría ser necesario conocimientos básicos de [Maven](https://maven.apache.org), [Grandle](https://gradle.org), [Docker](https://www.docker.com), [Shell Script](https://en.wikipedia.org/wiki/Shell_script), [curl](https://curl.haxx.se), etc.
 
@@ -20,8 +20,8 @@ También, dependiendo del módulo tratado, y dependiendo de las diferentes tecno
 
 ## Partes
 
-1. [Recepción de actividades con GIT](../Git-0-RecepcionActividadesGit)
-2. [Validacion Actividades en un entorno de Entrega e Integración Continuada](../Jenkins-00-ValidacionActividadesJenkins)
+1. [Recepción de actividades con GIT](Git-0-RecepcionActividadesGit)
+2. [Validacion Actividades en un entorno de Entrega e Integración Continuada](Jenkins-00-ValidacionActividadesJenkins)
 
 ## Licencia
 
