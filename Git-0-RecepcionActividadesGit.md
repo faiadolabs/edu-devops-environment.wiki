@@ -24,17 +24,17 @@ Es un requisito tanto para el intructor como para los alumnos. Es necesario intr
 
 ## Pasos para crear un entorno de realización de actividades
 
-1. [PRIMER PASO](Git-1-PlanteamientoDeActividad.md): Depositar un recurso o el **planteamiento de una actividad** en un repositorio local y sincronizado en un repositorio en Bitbucket.
+1. [PRIMER PASO](Git-1-PlanteamientoDeActividad): Depositar un recurso o el **planteamiento de una actividad** en un repositorio local y sincronizado en un repositorio en Bitbucket.
 
-2. [SEGUNDO PASO](Git-2-RegistroEnBitbucket.md): **Licencia para ámbito académico de Atlassian** para el instructor. Registro de alumnos en Bitbucket y creación de grupos de alumnos. Motivos por la elección de este servicio.
+2. [SEGUNDO PASO](Git-2-RegistroEnBitbucket): **Licencia para ámbito académico de Atlassian** para el instructor. Registro de alumnos en Bitbucket y creación de grupos de alumnos. Motivos por la elección de este servicio.
 
-3. [TERCER PASO](Git-3-RepositorioOrigenForks.md): Compartir repositorios al grupo para que los alumnos contribuyan al mismo, bien aportando correcciones o sugerencias, solicitudes de aclaración de especificaciones de una actividad, o cualquier otra cosa en la que **el alumno pueda contribuir a mejorar los recursos didácticos**. *Pull requests*.
+3. [TERCER PASO](Git-3-RepositorioOrigenForks): Compartir repositorios al grupo para que los alumnos contribuyan al mismo, bien aportando correcciones o sugerencias, solicitudes de aclaración de especificaciones de una actividad, o cualquier otra cosa en la que **el alumno pueda contribuir a mejorar los recursos didácticos**. *Pull requests*.
 
-4. [CUARTO PASO](Git-4-RepositorioForkActividad.md): Creación de sus propios **repositorios privados** (**forks del repositorio del profesor**) donde los alumnos pueden tener su solución a la actividad. Otorgamiento de permisos de acceso al instructor. Y método de obtención de novedades sobre la actualización o corrección de las especificaciones.
+4. [CUARTO PASO](Git-4-RepositorioForkActividad): Creación de sus propios **repositorios privados** (**forks del repositorio del profesor**) donde los alumnos pueden tener su solución a la actividad. Otorgamiento de permisos de acceso al instructor. Y método de obtención de novedades sobre la actualización o corrección de las especificaciones.
 
-5. [QUINTO PASO](Git-5-ScriptEduGit.md): **Obtención de actividad de los alumnos** por parte del instructor. Scripts. Creación de sugerencias a los alumnos.
+5. [QUINTO PASO](Git-5-ScriptEduGit): **Obtención de actividad de los alumnos** por parte del instructor. Scripts. Creación de sugerencias a los alumnos.
 
-6. [SEXTO PASO](Git-6-ArchivoBranchesAlumnos.md): **Archivo** de actividades de alumnos curso tras curso.
+6. [SEXTO PASO](Git-6-ArchivoBranchesAlumnos): **Archivo** de actividades de alumnos curso tras curso.
 
 ## Ventajas para el profesor
 
